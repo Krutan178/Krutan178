@@ -38,10 +38,10 @@ krutan@github:~$ tree ./stack -L 1
 ./stack
 ├── frontend/  →  TypeScript · React · Next.js · Nuxt · Tailwind · Vite
 ├── backend/   →  Python · Flask · FastAPI · Node · Express · NestJS · JWT
-├── data/      →  MySQL · PostgreSQL · MongoDB · Redis · SQLite · RabbitMQ
+├── data/      →  MySQL · PostgreSQL · pgAdmin · MongoDB · Redis · SQLite · MinIO · RabbitMQ
 ├── iot/       →  Raspberry Pi · Linux · MQTT · Docker · 4G GSM
 ├── ml/        →  NumPy · Pandas · Matplotlib · PyTorch · Scikit-learn
-└── devtools/  →  Git · Postman · OpenAPI · ESLint · Selenium · Figma · Canva
+└── devtools/  →  Git · Postman · OpenAPI · Dokploy · ESLint · Selenium · Figma · Canva
 ```
 
 <div align="center">
